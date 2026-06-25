@@ -111,8 +111,8 @@ graph TD
 
 ## Assets
 
-* **Workflow Diagram**: [assets/architecture_diagram.png](file:///c:/Users/Admin/OneDrive/Desktop/adk-workspace/debatearena-ai/assets/architecture_diagram.png)
-* **Cover Page Banner**: [assets/cover_page_banner.png](file:///c:/Users/Admin/OneDrive/Desktop/adk-workspace/debatearena-ai/assets/cover_page_banner.png)
+* **Workflow Diagram**: [assets/workflow_diagram.png](assets/workflow_diagram.png)
+* **Cover Page Banner**: [assets/cover_page_banner.png](assets/cover_page_banner.png)
 
 ## Demo Script
 
