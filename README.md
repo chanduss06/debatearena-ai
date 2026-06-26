@@ -116,4 +116,10 @@ graph TD
 
 ## Demo Script
 
-* See [DEMO_SCRIPT.txt](file:///c:/Users/Admin/OneDrive/Desktop/adk-workspace/debatearena-ai/DEMO_SCRIPT.txt) for spoken narration.
+* See [DEMO_SCRIPT.txt](DEMO_SCRIPT.txt) for spoken narration.
+
+## Demo Video
+[Watch the 5-minute demo on YouTube](<your-youtube-link>)
+
+# Windows alternative:
+uv sync
