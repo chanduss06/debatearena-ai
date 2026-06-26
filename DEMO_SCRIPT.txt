@@ -1,13 +1,35 @@
-[0:00 — HOOK] DebateArena AI helps teams quickly explore the strengths and weaknesses of arguments by pitting two AI agents against each other, delivering balanced, fact‑checked debate outcomes.
+[0:00 — HOOK] DebateArena AI helps teams quickly explore the strengths and weaknesses of
+arguments by pitting two AI agents against each other, delivering balanced, 
+fact‑checked debate outcomes.
 
-[0:20 — WHAT IT IS] It's a multi‑agent system built with ADK 2.0 that orchestrates a debate: a user‑submitted motion is fed to two specialized agents – the For‑Agent generating supporting arguments and the Against‑Agent crafting counter‑arguments.
+[0:20 — WHAT IT IS] It's a multi‑agent system built with ADK 2.0 that orchestrates a 
+debate:
+a user‑submitted motion is fed to two specialized agents – the For‑Agent generating 
+supporting arguments and the Against‑Agent crafting counter‑arguments.
 
-[0:40 — SHOW THE BANNER] (show assets/cover_page_banner.png) The project visualises the debate flow in a sleek dark‑mode UI, highlighting AI‑driven reasoning.
+[0:40 — SHOW THE BANNER] (show assets/cover_page_banner.png) The project visualises the 
+debate flow in a sleek dark‑mode UI, highlighting AI‑driven reasoning.
 
-[1:00 — ARCHITECTURE] (show assets/workflow_diagram.png) The flow goes: User Input → **Debate Orchestrator** node routes the motion → **For‑Agent** and **Against‑Agent** run in parallel → **Security Checkpoint** scrubs PII and blocks malicious prompts → agents invoke **MCP tools** (Factual Search, Expert Opinion, Statistical Analysis) as needed → **Result Aggregation** merges arguments → final response returned to the user.
+[1:00 — ARCHITECTURE] (show assets/workflow_diagram.png) 
+The flow goes: User Input → **Debate Orchestrator** node routes the motion 
+→ **For‑Agent** and **Against‑Agent** run in parallel → 
+**Security Checkpoint** scrubs PII and blocks malicious prompts → 
+agents invoke **MCP tools** (Factual Search, Expert Opinion, Statistical Analysis) 
+as needed → **Result Aggregation** merges arguments → final response returned to the 
+user.
 
-[2:00 — LIVE DEMO] (switch to playground at localhost:18081) I’ll type a sample motion: "Should cities ban private cars?" The orchestrator sends this to both agents. The For‑Agent argues environmental benefits of reduced traffic, while the Against‑Agent cites personal freedom and economic impact. The security checkpoint cleans any accidental PII. The agents call the Factual Search tool for emission statistics and the Expert Opinion tool for urban planning insights. The aggregated output presents concise pro and con points with citations.
+[2:00 — LIVE DEMO] (switch to playground at localhost:18081) I’ll type a 
+sample motion: "Should cities ban private cars?" The orchestrator sends this to both 
+agents. The For‑Agent argues environmental benefits of reduced traffic, while the 
+Against‑Agent cites personal freedom and economic impact. The security checkpoint 
+cleans any accidental PII. The agents call the Factual Search tool for emission 
+statistics and the Expert Opinion tool for urban planning insights. The aggregated 
+output presents concise pro and con points with citations.
 
-[3:00 — SECURITY & MCP] The security checkpoint ensures no PII leaks and blocks injection attempts. MCP tools enrich arguments: factual data from reputable sources, expert commentary, and statistical confidence scores, guaranteeing trustworthy debate content.
+[3:00 — SECURITY & MCP] The security checkpoint ensures no PII leaks and blocks 
+injection attempts. MCP tools enrich arguments: factual data from reputable sources, 
+expert commentary, and statistical confidence scores, guaranteeing trustworthy debate 
+content.
 
-[3:30 — CLOSING] With DebateArena AI you get an instant, balanced debate, ready for decision‑makers, educators, or anyone curious about nuanced arguments.
+[3:30 — CLOSING] With DebateArena AI you get an instant, balanced debate, ready for 
+decision‑makers, educators, or anyone curious about nuanced arguments.
