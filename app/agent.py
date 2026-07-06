@@ -111,6 +111,25 @@ Provide a clean, objective breakdown.
     output_key="bias_report"
 )
 
+async def orchestrator_after_callback(ctx=None, callback_context=None):
+    cb_ctx = ctx or callback_context
+    # Find the last model event in the session that does not have function calls
+    model_events = [
+        e for e in cb_ctx.session.events
+        if e.content and e.content.role == "model" and not e.get_function_calls()
+    ]
+    if model_events:
+        last_event = model_events[-1]
+        text = "".join(p.text for p in last_event.content.parts if p.text and not p.thought)
+        if text.strip():
+            from google.adk.utils._schema_utils import validate_schema
+            try:
+                output = validate_schema(DebateTranscript, text)
+                cb_ctx.state["debate_transcript"] = output
+                cb_ctx.output = output
+            except Exception as e:
+                logger.error(f"Failed to validate debate transcript: {e}")
+
 # Orchestrator Agent
 debate_orchestrator = LlmAgent(
     name="debate_orchestrator",
@@ -129,7 +148,8 @@ Always call all three tools to get a complete picture before responding.
 """,
     tools=[AgentTool(for_agent), AgentTool(against_agent), AgentTool(bias_detector)],
     output_schema=DebateTranscript,
-    output_key="debate_transcript"
+    output_key="debate_transcript",
+    after_agent_callback=orchestrator_after_callback
 )
 
 # Synthesis Agent
@@ -208,7 +228,7 @@ def security_event(node_input: str) -> Event:
     )
 
 @node(rerun_on_resume=True)
-async def user_interaction(ctx: Context, node_input: dict):
+async def user_interaction(ctx: Context, node_input):
     if not ctx.resume_inputs or "user_decision" not in ctx.resume_inputs:
         yield RequestInput(
             interrupt_id="user_decision",
@@ -275,3 +295,5 @@ app = App(
     name="app",
     root_agent=debate_workflow,
 )
+
+root_agent = debate_workflow
