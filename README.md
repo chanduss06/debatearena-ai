@@ -119,7 +119,4 @@ graph TD
 * See [DEMO_SCRIPT.txt](DEMO_SCRIPT.txt) for spoken narration.
 
 ## Demo Video
-[Watch the 5-minute demo on YouTube](<your-youtube-link>)
-
-# Windows alternative:
-uv sync
+[Watch the 5-minute demo on YouTube](https://youtu.be/qtk2AxKK0io)
